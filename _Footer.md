@@ -1,0 +1,18 @@
+# aplicação mobile:
+
+O aplicativo tem a funcionalidade de informar os usuarios da diversidade do hip-hop em são paulo. Para isso conta-se com audios de diferentes musicas, localização de cada evento, caixa de pesquisa, atualização de informações.
+
+## Telas Dinamicas: 2,3,4,5
+
+## Telas Estaticas: 1 e 6
+
+## As telas que serao MVP são 1, 3 e 4 telas.
+
+## Widgets:
+-Imagens (exibe imagens no aplicativo);
+
+-Animação (diferentes animações podem ser adicionadas ao aplicativo conforme preferir);
+
+-Modelos de interação a toque (interações de toque no aplicativo com arrastar, tocar são tipos de eventos ao tocar);
+
+-Barra de aplicativo ( uma barra que aparece as notificações ou conteudos na parte superior da tela);
